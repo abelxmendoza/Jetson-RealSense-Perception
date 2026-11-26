@@ -12,6 +12,18 @@ A **hardware-first** real-time perception and reactive control system running on
 
 ---
 
+## Current work — November 2026
+
+This stack is the capture and perception base for a new verification project, **Real Room → Verified Rover Simulation**: scan a real room with the D455, reconstruct it, score the reconstruction against tape-measured ground truth, build a Gazebo twin at the measured dimensions, and run a simulated rover in it with published error numbers at every step.
+
+- **Phase 0 (in progress, started Nov 26, 2026):** D455 depth characterization — tape-measure a flat target at 0.6, 1, 2, 3, and 4 m and record the depth the camera reports at each distance, producing a reported-vs-actual error table for this specific camera.
+- **Ground truth first:** room measurements (tape, laid out as a cross to define the room's two floor axes) were started Nov 26, 2026, before any reconstruction exists.
+- **Planned for Phase 2 (not yet run):** a measured comparison of two reconstruction engines on the same recorded bag — RTAB-Map (this stack's classical path) vs. Robbyant's LingBot-Map streaming reconstructor (open-source release; its "Refine" drift-correction step is not in the open release, so the comparison covers streaming reconstruction only) — both scored against the same tape sheet.
+
+This repo stays hardware-first (see Design Decisions below); the simulation and twin work lives in the new project, not here.
+
+---
+
 ## System Pipeline
 
 ```
