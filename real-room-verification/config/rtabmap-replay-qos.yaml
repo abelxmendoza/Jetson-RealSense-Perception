@@ -1,0 +1,20 @@
+/camera/camera/color/image_raw:
+  reliability: reliable
+  durability: volatile
+  history: keep_last
+  depth: 10
+/camera/camera/aligned_depth_to_color/image_raw:
+  reliability: reliable
+  durability: volatile
+  history: keep_last
+  depth: 10
+/camera/camera/color/camera_info:
+  reliability: reliable
+  durability: volatile
+  history: keep_last
+  depth: 10
+/tf_static:
+  reliability: reliable
+  durability: transient_local
+  history: keep_last
+  depth: 10

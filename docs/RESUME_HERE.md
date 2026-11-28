@@ -3,6 +3,22 @@
 Read AGENTS.md, PROJECT_PLAN.md and ENVIRONMENT_CONTRACT.md before editing.
 Updated 2026-10-19, Los Angeles time.
 
+
+## D455 clearance pilot — 2026-11-27
+
+- The private recorder and three-sweep clearance scorer are ready. A synthetic
+  regression verifies the JSON and Markdown `remeasure` verdict when one
+  sweep disagrees with the threshold decision.
+- The [offline RTAB-Map replay](RTABMAP_REPLAY.md) processed 32 matched RGB-D
+  pairs from one stationary D455 recording. An export-only run with stationary
+  keyframe retention produced 12 estimated camera poses and a 33,259-point
+  PLY. The bag and exports are private.
+- Next field gate: set up one clearly passing opening and one near the
+  threshold. Record three independent moving sweeps and repeated tape
+  measurements for each. Score both settings, then compare tape-derived
+  and scan-derived Gazebo runs on the fixed rover route. Follow the
+  [pilot protocol](ROOM_GEOMETRY.md#darkstar-pilot-experiment).
+
 ## Current state
 
 - Original main is 6090bf9; fetched Mac work is on
