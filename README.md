@@ -24,6 +24,15 @@ This repo stays hardware-first (see Design Decisions below); the simulation and 
 
 ---
 
+## Living-room twin handoff
+
+The first target is a measured living-room twin in [RealmForge XR](https://github.com/abelxmendoza/RealmForge-XR), openable on desktop and Quest VR. This repo owns D455 characterization, Jetson capture and aligned RGB-D inputs. Use the same recorded walkthrough and independent tape measurements for RTAB-Map and the released LingBot-Map pipeline. Calibrate against valid D455 depth and check scale against held-out room spans. RobotForge’s existing Open3D replay is an additional baseline.
+
+Keep the recording format explicit. The RobotForge replay command uses a librealsense `.bag`. A ROS 2 bag requires a ROS-aware exporter for timestamped color, aligned depth, intrinsics and relevant transforms. Keep raw room captures local and export a calibrated GLB for RealmForge Property scans. The shared scenario will later place a versioned Omega1 in that room and link its route preview and physics run from Darkstar Robotics.
+
+- [RealSense and LingBot-Map capture plan](https://github.com/abelxmendoza/RobotForge-Hackathon/blob/main/docs/superpowers/plans/2026-11-29-realsense-lingbot-map.md)
+- [Darkstar Robotics cross-app roadmap](https://github.com/abelxmendoza/RobotForge-Hackathon/blob/main/docs/superpowers/plans/2026-11-29-darkstar-robotics.md)
+
 ## System Pipeline
 
 ```
